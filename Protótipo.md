@@ -2,6 +2,7 @@ prototipo do app
 
 - Finalidade
 - Biografia + Empresa + Sites Oficiais
+    - https://castlevania.fandom.com/wiki/Ayami_Kojima#Production_roles
 - Trabalhos significativos 
 
 Cada tela do prototipo
