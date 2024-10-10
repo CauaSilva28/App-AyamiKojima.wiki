@@ -24,7 +24,7 @@ Fontes:
   - Começou a pintar de aquarela desde a escola. Gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas com isso ela se familiarizou com pinturas tradicionais.
   -  Kojima participou de vários livros que descrevem suas técnicas de desenho, como Japanese Color Kingdom series e Comickers magazine series.
   - Processo Criativo: Esboço com Conté, sombreamento com mais conté e tinta indiana, aprofundar as texturas e criando um background tridimensional, sua marca. Depois, as cores bases são pintadas usando tinta acrílica diluída, mais cores predominantes são adicionadas, um esfumaço pelo dedo para dar um glow na pintura, para dar um complemento é utilizado cores metálicas para dar highlight e por fim um retoques para destacar o brilho.
- - Kojima não está em ativa no mercado no momento, fazendo muita falta a indústria.
+  - Kojima não está em ativa no mercado no momento, fazendo muita falta a indústria.
 
 - https://portalhqpb.com.br/artidtas-que-voce-precisa-conhecer-ayami-kojima/
 - https://mangaleap.com.br/tecnica-de-desenhos/estilo-de-ayami-kojima/
