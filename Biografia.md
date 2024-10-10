@@ -36,7 +36,7 @@ Por sua arte ser única Kojima participou de vários livros que descrevem suas t
 ### Atualmente (2024)
 Kojima não está em ativa no mercado no momento, fazendo muita falta a indústria.
 
-Fontes:
+## Fontes:
 - https://www.creativeuncut.com/artist-profile-ayami-kojima.html
   - Autodidata
   - Arte Distinta
