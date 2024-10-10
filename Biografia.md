@@ -18,7 +18,7 @@ Fontes:
   - Arte Distinta
   - Foi freelancer (Design e Ilustradora) antes de começar a trabalhar para video games
   - Seus primeiros trabalhos foi fazendo capas de livros 
-  - Ganhou popularidade e reconhecido no lançamento de Castlevania Symphony of the Night em 1997
+  - Ganhou popularidade e reconhecido no lançamento de Castlevania Symphony of the Night em 1997 para playstation
   - Fez artes de diversos jogos durante os anos, como Soldnerschild e Dynasty Warriors, mas Castlevania se tornou seu marco
   - Seu estilo artístico Gótico tornou sua marca
   - Começou a pintar de aquarela desde a escola. Gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas com isso ela se familiarizou com pinturas tradicionais.
@@ -27,6 +27,14 @@ Fontes:
   - Kojima não está em ativa no mercado no momento, fazendo muita falta a indústria.
 
 - https://portalhqpb.com.br/artidtas-que-voce-precisa-conhecer-ayami-kojima/
+  -  Seus primeiros trabalhos enquanto artista foram ilustrando capas para vários romances, como Cluster Saga e Nobunaga’s Ambition
+  - Possuí fascínio por filmes assustadores, cirurgias e coisas macabras
+  - É fã de mangás shounen
+  - Foi destaque em vários livros tecnicos artisticos como na série Japanese Color Kingdom e na revista Comickers, que apresentam técnicas por mangakás populares como quadrinistas ocidentais
+  - Processo criativo: Começa com um esboço com pasteis ou bastões Conté, depois introduz sombras com Conté e tinta Nanquim. O fundo é destacado com textura, uma pegada tridimensional com espátulas e pasta modeladora. Em seguida, as cores de base são pintadas com tinta acrílica diluída. No final ela retoca seu trabalho com brilhos feitos por tinta metálica e com um acabamento em polímero brilhante.
+  - Visual medieval com forte influência da arte renascentista. Um estilo gótico com traços melancólicoas e macabros.
+  - Sua arte virou destaca na industria por ser extremamente detalhado, original e bem produzido. Além de receber ainda mais crédito por ser uma época que tinha muitas restrições nos gráficos 2D.
+ 
 - https://mangaleap.com.br/tecnica-de-desenhos/estilo-de-ayami-kojima/
 - https://castlevania.fandom.com/wiki/Ayami_Kojima
 - https://www.youtube.com/watch?v=29-muYSp0zg
