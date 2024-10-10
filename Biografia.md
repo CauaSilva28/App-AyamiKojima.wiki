@@ -5,21 +5,21 @@ O intuito dessa página é contar a biografia da artista japonesa Ayami Kojima.
 - Origem
 - Curiosidades
 - Início da carreira
-- Estilo artístico + Influências
+- Estilo artístico
 - Trabalhos notáveis
 - Legado e impacto
 - Atualmente (2024)
 
 ### Origem
-Ayami Kojima é uma artista japonesa autodidata extremamente reservada, reclusa e autônoma, toda a sua trajetória social e artística até seu envolvimento com a Konami é desconhecida, tanto quanto sua data de nascimento. Começou a pintar de aquarela desde a escola, gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas com isso ela se familiarizou com pinturas tradicionais.
+Ayami Kojima é uma artista japonesa autodidata extremamente reservada, reclusa e autônoma, toda a sua trajetória social e artística até seu envolvimento com a Konami é desconhecida, tanto quanto sua data de nascimento. Começou a pintar aquarela desde a escola, gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas e com isso ela se familiarizou com pinturas tradicionais desde cedo.
 
 ### Curiosidades
  - Possuí fascínio por filmes assustadores, cirurgias e coisas macabras
   - É fã de mangás shounen
 
 ### Início da carreira
-Foi freelancer (Design e Ilustradora) de capas de livros e revistas antes de começar a trabalhar para video games.
-Seus primeiros trabalhos foram ilustrando capas para vários romances, como: Kuronuma Odile, Cluster saga, Ranryouou, silver requiem, island of depraved angels, alexandrite e nobunaga´s ambition. Kojima também fazia ilustrações preto e branco para diversos trabalhos como Chamber of Commerce series. E fez alguns character designs para os livros do Kikuchi hideyuki, criador de vampire hunter D, como: Majin, Ranken, Yig, Youmaki, Hunting the Shadows e Blue runner.
+Foi freelancer (Design e Ilustradora) de capas de livros e revistas antes de começar a trabalhar para games.
+Seus primeiros trabalhos foram ilustrando capas para vários romances, como: Kuronuma Odile, Cluster saga, Ranryouou, silver requiem, island of depraved angels, alexandrite e nobunaga´s ambition. Kojima também fazia ilustrações preto e branco, como: Chamber of Commerce series. E fez alguns character designs para os livros do Kikuchi hideyuki, criador de vampire hunter D, como: Majin, Ranken, Yig, Youmaki, Hunting the Shadows e Blue runner.
 
 ### Estilo artístico
 Seu Processo artísto consiste em começar com um esboço com pasteis ou bastões Conté, depois introduz sombras com Conté e tinta Nanquim. O fundo é destacado com textura, uma pegada tridimensional com espátulas e pasta modeladora. Em seguida, as cores de base são pintadas com tinta acrílica diluída. No final ela retoca seu trabalho com brilhos feitos por tinta metálica e com um acabamento em polímero brilhante.
