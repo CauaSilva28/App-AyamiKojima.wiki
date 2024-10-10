@@ -3,14 +3,38 @@ O intuito dessa página é contar a biografia da artista japonesa Ayami Kojima.
 
 ## Sumário
 - Origem
+- Curiosidades
 - Início da carreira
-- Estilo artístico
+- Estilo artístico + Influências
 - Trabalhos notáveis
-- Contribuições para a indústria de jogos
-- Influências
-- Reconhecimento e prêmios
 - Legado e impacto
-- Projetos futuros ou atuais
+- Atualmente (2024)
+
+### Origem
+Ayami Kojima é uma artista japonesa autodidata extremamente reservada, reclusa e autônoma, toda a sua trajetória social e artística até seu envolvimento com a Konami é desconhecida, tanto quanto sua data de nascimento. Começou a pintar de aquarela desde a escola, gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas com isso ela se familiarizou com pinturas tradicionais.
+
+### Curiosidades
+ - Possuí fascínio por filmes assustadores, cirurgias e coisas macabras
+  - É fã de mangás shounen
+
+### Início da carreira
+Foi freelancer (Design e Ilustradora) de capas de livros e revistas antes de começar a trabalhar para video games.
+Seus primeiros trabalhos foram ilustrando capas para vários romances, como: Kuronuma Odile, Cluster saga, Ranryouou, silver requiem, island of depraved angels, alexandrite e nobunaga´s ambition. Kojima também fazia ilustrações preto e branco para diversos trabalhos como Chamber of Commerce series. E fez alguns character designs para os livros do Kikuchi hideyuki, criador de vampire hunter D, como: Majin, Ranken, Yig, Youmaki, Hunting the Shadows e Blue runner.
+
+### Estilo artístico
+Seu Processo artísto consiste em começar com um esboço com pasteis ou bastões Conté, depois introduz sombras com Conté e tinta Nanquim. O fundo é destacado com textura, uma pegada tridimensional com espátulas e pasta modeladora. Em seguida, as cores de base são pintadas com tinta acrílica diluída. No final ela retoca seu trabalho com brilhos feitos por tinta metálica e com um acabamento em polímero brilhante.
+Seu estilo artístico remete um visual medieval com forte influência da arte renascentista. Um estilo gótico com traços melancólicoas e macabros em uma união sublime entre elegância e obscuridade com linhas finas e detalhes intrincados que dão uma profundidade notável às suas criações. A influência de Gustav Klimt e Egon Schiele é evidente, mas Kojima infunde sua obra com uma modernidade única. Seu horror gótico, atraiu muitos fãs do gênero pela atmosfera envolvente criada através de sombras habilidosas, iluminação dramática e poses dinâmicas. Além de que sua arte virou destaque na indústria por ser extremamente detalhado, original e bem produzido. Além de receber ainda mais crédito por ser uma época que tinha muitas restrições nos gráficos 2D.
+Cada obra de Kojima conta uma história visualmente rica, revelando nuances complexas da personalidade dos personagens. Seu comprometimento com a pesquisa e imersão nas temáticas dos jogos destaca não apenas sua habilidade técnica, mas também sua dedicação ao universo artístico que ela contribui para moldar.
+ 
+### Trabalhos notáveis
+Ganhou popularidade e reconhecimento no lançamento de Castlevania Symphony of the Night em 1997 para playstation, justo no seu primeiro trabalho na carreira de jogos. Fez artes de diversos jogos durante os anos, como Soldnerschild, chou-denki card battle, Samurai Warriors 3 e Dynasty warriors 7, mas Castlevania se tornou seu marco. Suas artes que estão em sua golden age: harmony of dissonance, aria of sorrow, lament of innonce, curse of darkness e dracula X chronicles.
+
+### Legado e impacto
+O legado de Ayami Kojima ecoa não apenas nos jogos em que deixou sua marca, mas também na inspiração que oferece a uma nova geração de artistas. Sua influência vai além do âmbito dos videogames, impactando a percepção da arte digital e inspirando aspirantes a artistas em busca da mesma excelência técnica e expressiva.
+Por sua arte ser única Kojima participou de vários livros que descrevem suas técnicas de desenho, como Japanese Color Kingdom series e Comickers magazine series.
+
+### Atualmente (2024)
+Kojima não está em ativa no mercado no momento, fazendo muita falta a indústria.
 
 Fontes:
 - https://www.creativeuncut.com/artist-profile-ayami-kojima.html
@@ -36,8 +60,6 @@ Fontes:
   - Sua arte virou destaca na industria por ser extremamente detalhado, original e bem produzido. Além de receber ainda mais crédito por ser uma época que tinha muitas restrições nos gráficos 2D.
  
 - https://mangaleap.com.br/tecnica-de-desenhos/estilo-de-ayami-kojima/
-  - Nascida em 26 de outubro de 1968 em Tóquio
-  - Sua jornada artística iniciou na Faculdade de Belas Artes de Musashino, onde aprofundou sua compreensão das técnicas clássicas e explorou novas formas de expressão artística.
   -  uma figura venerada entre os fãs
   -  união sublime entre elegância e obscuridade
   - linhas finas e detalhes intrincados que dão uma profundidade notável às suas criações
@@ -49,11 +71,14 @@ Fontes:
   - Cada obra de Kojima conta uma história visualmente rica, revelando nuances complexas da personalidade dos personagens. Seu comprometimento com a pesquisa e imersão nas temáticas dos jogos destaca não apenas sua habilidade técnica, mas também sua dedicação ao universo artístico que ela contribui para moldar.
   - O legado de Ayami Kojima ecoa não apenas nos jogos em que deixou sua marca, mas também na inspiração que oferece a uma nova geração de artistas. Sua influência vai além do âmbito dos videogames, impactando a percepção da arte digital e inspirando aspirantes a artistas em busca da mesma excelência técnica e expressiva.
 
-- https://castlevania.fandom.com/wiki/Ayami_Kojima
 - https://www.youtube.com/watch?v=29-muYSp0zg
-- https://youtu.be/orfsrh6jq_k?si=D3AhdNOtYfBvA7bM
-- https://youtu.be/Y9lJBPrMNFg?si=Pto10EBfFG-WGXWU
-- https://youtu.be/rMnJqBLqJTo?si=gzUeCquPq6qPaDdO
-- https://youtu.be/LWIRugc0zVc?si=UByCrZ_k-rvY_1_-
-- https://youtu.be/atgRuiozRfM?si=drCHhORuxRYTOHMG
+  - Freelancer em capas de livros e revistas
+  - Kuronuma Odile, Cluster saga, Ranryouou, silver requiem, island of depraved angels, alexandrite e nobunaga´s ambition -> Livros
+  - Kojima também fazia ilustrações preto e branco para diversos trabalhos como Chamber of Commerce series  
+  - Fez algumas ilustrações para as novels do Kikuchi hideyuki, criador de vampire hunter D como: Majin, Ranken, Yig, Youmaki, Hunting the Shadows e Blue runner
+  - Ela debutou na carreira de games em 1997 com Castlevania Symphony of the night
+  -  antes que ela trabalhasse na cronica de castlevania no começo de 2000, ela fez ilustrações para Soldnerschild e chou-denki card battle
+  - artes que estão em sua golden age: harmony of dissonance, aria of sorrow, lament of innonce, curse of darkness e dracula X chronicles
+  - Em 2010, ela fez arte para Samurai Warriors 3 e Dynasty warriors 7
 
+- https://aminoapps.com/c/m-arte/page/item/ayami-kojima/xl15_qguQIw281L8JVMoVkD865PzQvQX6R
