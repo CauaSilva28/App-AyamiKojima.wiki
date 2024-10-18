@@ -27,6 +27,11 @@ Seus primeiros trabalhos foram ilustrando capas para vários romances, como: Kur
 Seu Processo artísto consiste em começar com um esboço com pasteis ou bastões Conté, depois introduz sombras com Conté e tinta Nanquim. O fundo é destacado com textura, uma pegada tridimensional com espátulas e pasta modeladora. Em seguida, as cores de base são pintadas com tinta acrílica diluída. No final ela retoca seu trabalho com brilhos feitos por tinta metálica e com um acabamento em polímero brilhante.
 Seu estilo artístico remete um visual medieval com forte influência da arte renascentista. Um estilo gótico com traços melancólicoas e macabros em uma união sublime entre elegância e obscuridade com linhas finas e detalhes intrincados que dão uma profundidade notável às suas criações. A influência de Gustav Klimt e Egon Schiele é evidente, mas Kojima infunde sua obra com uma modernidade única. Seu horror gótico, atraiu muitos fãs do gênero pela atmosfera envolvente criada através de sombras habilidosas, iluminação dramática e poses dinâmicas. Além de que sua arte virou destaque na indústria por ser extremamente detalhado, original e bem produzido. Além de receber ainda mais crédito por ser uma época que tinha muitas restrições nos gráficos 2D.
 Cada obra de Kojima conta uma história visualmente rica, revelando nuances complexas da personalidade dos personagens. Seu comprometimento com a pesquisa e imersão nas temáticas dos jogos destaca não apenas sua habilidade técnica, mas também sua dedicação ao universo artístico que ela contribui para moldar.
+
+<img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/workspace.png" width="450">
+
+<img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/drawProgress.png" width="420">
+
  
 ### Trabalhos notáveis
 Ganhou popularidade e reconhecimento no lançamento de Castlevania Symphony of the Night em 1997 para playstation, justo no seu primeiro trabalho na carreira de jogos. Fez artes de diversos jogos durante os anos, como Soldnerschild, chou-denki card battle, Samurai Warriors 3 e Dynasty warriors 7, mas Castlevania se tornou seu marco. Suas artes que estão em sua golden age: harmony of dissonance, aria of sorrow, lament of innonce, curse of darkness e dracula X chronicles.
