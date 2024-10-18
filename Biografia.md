@@ -13,6 +13,8 @@ O intuito dessa página é contar a biografia da artista japonesa Ayami Kojima.
 ### Origem
 Ayami Kojima é uma artista japonesa autodidata extremamente reservada, reclusa e autônoma, toda a sua trajetória social e artística até seu envolvimento com a Konami é desconhecida, tanto quanto sua data de nascimento. Começou a pintar aquarela desde a escola, gostava de ir em lojas de pinturas, explorar novas formas de reproduzir técnicas artísticas e com isso ela se familiarizou com pinturas tradicionais desde cedo.
 
+<img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/AyamiKojimaPerfil1.png" width="200"  style="border-radius:50%">
+
 ### Curiosidades
  - Possuí fascínio por filmes assustadores, cirurgias e coisas macabras
   - É fã de mangás shounen
