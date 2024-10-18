@@ -82,3 +82,4 @@ Kojima não está em ativa no mercado no momento, fazendo muita falta a indústr
   - Em 2010, ela fez arte para Samurai Warriors 3 e Dynasty warriors 7
 
 - https://aminoapps.com/c/m-arte/page/item/ayami-kojima/xl15_qguQIw281L8JVMoVkD865PzQvQX6R
+- http://castlevania.neo-romance.net/ 
