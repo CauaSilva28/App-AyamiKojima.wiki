@@ -1,10 +1,10 @@
-# Desenvolvimento técnico
+#  🖥️ Desenvolvimento técnico
 
 <details>
 <summary> <b>Classes Utilizadas e suas Funcionalidades</b> </summary>
 
 #### Classe Arte
-Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do Titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
+Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
 
 ```
 class Arte{
@@ -75,7 +75,7 @@ class Projetos{
 <details>
 <summary> <b>Estruturas Importantes do Projeto</b> </summary>
 
-### Configuração de Telas do Projeto
+#### Configuração de Telas do Projeto
 
 ```
 class _MyHomePageState extends State<MyHomePage> {
@@ -95,9 +95,10 @@ class _MyHomePageState extends State<MyHomePage> {
 
 ```
 
-### Direcionamento Link
+####  Direcionamento Link
 Há duas estruturas precisas para que o link funcione, a primeira é a estrutura dentro do *Body* mais focado na apresentação visual; Já a segunda, conecta a parte visual com o proposito de ir para o vídeo.
 
+Ao clicar no link irá para o vídeo + Style do Texto:
 
 ```
             GestureDetector(
@@ -117,7 +118,7 @@ Há duas estruturas precisas para que o link funcione, a primeira é a estrutura
               ),
             ),
 ```
-Ao clicar no link irá para o vídeo + Style do Texto
+Ao apertar o link, este código será acionado para que a ida ao vídeo seja assíncrona, e caso não dê certo o usuário receber um aviso que não pôde fazer o lauch (abrir).
 
 ```
 Future<void> IrParaSite() async {
@@ -130,9 +131,8 @@ Future<void> IrParaSite() async {
   }
 }
 ```
-Ao apertar o link, este código será acionado para que a ida ao vídeo seja assíncrona, e caso não dê certo o usuário receber um aviso que não pôde fazer o lauch.
 
-### Identificação de Categorias e Subcategorias da Tela
+#### Identificação de Categorias e Subcategorias da Tela
 
 ```
 class _ProjetosPageState extends State<ProjetosPage> {
@@ -205,7 +205,7 @@ Widget _areaBotoesCategoria(String tabName, subSelecionada) {
   }
 ```
 
-### Conteúdo da Categoria
+#### Conteúdo da Categoria
 ```
 Widget _conteudoCategorias() {
     if (selectedTab == 'Jogos') {
@@ -294,7 +294,7 @@ Widget _areaBotoesSubCategoria(String subCategoriaNome) {
   }
 ```
 
-### Conteúdo de Subcategoria
+#### Conteúdo de Subcategoria
 ```
 Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext context) {
   if (selectedTab == 'Jogos') {
@@ -378,11 +378,13 @@ Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext co
 </details>
 
 <details>
-<summary> <b>Implementação de uma nova Fonte</b> </summary>
-Primeiro foi preciso baixar a fonte de preferência e colocá-la na pasta de fontes:
- <b> app_ayamikojima>fonts>CastoroTitling-Regular.ttf </b>
+<summary><b>Implementação de uma nova Fonte</b></summary>
 
-E na parte da implementação dela foi feita por meio do 
+ - Primeiro foi preciso baixar a fonte de preferência e colocá-la na pasta de fontes:  
+<b> app_ayamikojima>fonts>CastoroTitling-Regular.ttf </b>  
+
+ - A parte da implementação dela foi feita no <b>Pubspec.yaml</b>:
+
 ```
  assets:
      - img/
@@ -392,3 +394,6 @@ E na parte da implementação dela foi feita por meio do
       fonts:
         - asset: fonts/CastoroTitling-Regular.ttf
 ```
+</details>
+
+📲 [Assista ao vídeo do App Aqui](https://youtu.be/cBScrI3E7xY?si=hjvd0TsJRRKRHsYY)
