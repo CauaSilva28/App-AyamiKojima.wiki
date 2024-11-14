@@ -96,7 +96,7 @@ class _MyHomePageState extends State<MyHomePage> {
 ```
 
 ####  Direcionamento Link
-Há duas estruturas precisas para que o link funcione, a primeira é a estrutura dentro do *Body* mais focado na apresentação visual; Já a segunda, conecta a parte visual com o proposito de ir para o vídeo.
+Existem duas estruturas necessárias para que o link funcione: a primeira, que está dentro do Body, é mais focada na apresentação visual; já a segunda, conecta a parte visual ao seu propósito de direcionar o usuário para o vídeo.
 
 Ao clicar no link irá para o vídeo + Style do Texto:
 
