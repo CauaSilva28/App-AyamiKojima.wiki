@@ -9,7 +9,7 @@
 ### **Tela de Carregamento**
 
 <div align="center">
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio.png" height="500px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio.png" height="600px"/>
 </div>
 
 <br>
@@ -23,9 +23,9 @@ A **tela de carregamento** é a primeira a ser exibida ao iniciar o aplicativo. 
 ### **Tela de Biografia**
 
 <div align="center">
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio1.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio2.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio3.png" height="500px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio1.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio2.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Bio3.png" height="600px"/>
 </div>
 
 <br>
@@ -43,9 +43,9 @@ Após a tela de carregamento, a **tela de biografia** apresenta informações so
 ### **Tela de Processo Criativo**
 
 <div align="center">
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle1.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle2.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle3.png" height="500px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle1.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle2.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/ArtStyle3.png" height="600px"/>
 </div>
 
 <br>
@@ -64,17 +64,17 @@ A **tela de processo criativo** exibe o processo artístico de Ayami Kojima, det
 
 #### Tela de Trabalhos em Jogos
 
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos1.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/2.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/3.png" height="500px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos1.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/2.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/3.png" height="600px"/>
 
 
 #### Tela de Trabalhos em Jogos
 
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos2.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos3.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos4.png" height="500px"/>
-  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos5.png" height="500px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos2.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos3.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos4.png" height="600px"/>
+  <img src="https://github.com/CauaSilva28/App-AyamiKojima/blob/main/readmeImgs/Trabalhos5.png" height="600px"/>
 
 </div>
 
