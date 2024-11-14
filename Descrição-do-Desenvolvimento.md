@@ -3,6 +3,7 @@
 # Tópicos
  - Classes Utilizadas e suas Funcionalidades
  - Estruturas Importantes do Projeto
+ - Implementação de uma nova Fonte
 
 ## Classes Utilizadas e suas Funcionalidades
 
@@ -376,4 +377,16 @@ Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext co
   return SizedBox.shrink();
 }
 ```
+## Implementação de uma nova Fonte
+app_ayamikojima>fonts>CastoroTitling-Regular.ttf
 
+
+```
+ assets:
+     - img/
+
+  fonts:
+    - family: Castoro
+      fonts:
+        - asset: fonts/CastoroTitling-Regular.ttf
+```
