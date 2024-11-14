@@ -396,4 +396,6 @@ Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext co
 ```
 </details>
 
-📲 [Assista ao vídeo do App Aqui](https://youtu.be/cBScrI3E7xY?si=hjvd0TsJRRKRHsYY)
+📲 [Assista ao vídeo do App Aqui](https://youtu.be/G-PvN4gFWFY?si=qdfNtdJf7zmLhmsM)
+
+
