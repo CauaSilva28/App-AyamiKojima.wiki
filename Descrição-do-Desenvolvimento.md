@@ -206,6 +206,8 @@ Widget _areaBotoesCategoria(String tabName, subSelecionada) {
 ```
 
 #### Conteúdo da Categoria
+Um conjunto de condições que verifica se o botão selecionado deve direcionar para parte de jogos ou gerais, se o selecionado for jogo, abrirá o conteúdo relacionado, se for geral, igualmente.
+
 ```
 Widget _conteudoCategorias() {
     if (selectedTab == 'Jogos') {
@@ -236,7 +238,7 @@ Widget _conteudoCategorias() {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: projetos
-                  .where((projeto) => projeto.categoria == 'Gerais') // Filtra por categoria 'Jogos'
+                  .where((projeto) => projeto.categoria == 'Gerais') // Filtra por categoria 'Gerais'
                   .map((categoria) {
                 return Row(
                   children: [
@@ -295,6 +297,8 @@ Widget _areaBotoesSubCategoria(String subCategoriaNome) {
 ```
 
 #### Conteúdo de Subcategoria
+Construção do conteúdo de acordo com a categoria escolhida.
+
 ```
 Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext context) {
   if (selectedTab == 'Jogos') {
