@@ -1,14 +1,10 @@
 # Desenvolvimento técnico
 
-# Tópicos
- - Classes Utilizadas e suas Funcionalidades
- - Estruturas Importantes do Projeto
- - Implementação de uma nova Fonte
+<details>
+<summary> <b>Classes Utilizadas e suas Funcionalidades</b> </summary>
 
-## Classes Utilizadas e suas Funcionalidades
-
-> ### Classe Arte
-> Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do Titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
+#### Classe Arte
+Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do Titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
 
 ```
 class Arte{
@@ -74,8 +70,10 @@ class Projetos{
   });
 }
 ```
+</details>
 
-## Estruturas Importantes do Projeto
+<details>
+<summary> <b>Estruturas Importantes do Projeto</b> </summary>
 
 ### Configuração de Telas do Projeto
 
@@ -377,10 +375,14 @@ Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext co
   return SizedBox.shrink();
 }
 ```
-## Implementação de uma nova Fonte
-app_ayamikojima>fonts>CastoroTitling-Regular.ttf
+</details>
 
+<details>
+<summary> <b>Implementação de uma nova Fonte</b> </summary>
+Primeiro foi preciso baixar a fonte de preferência e colocá-la na pasta de fontes:
+ <b> app_ayamikojima>fonts>CastoroTitling-Regular.ttf </b>
 
+E na parte da implementação dela foi feita por meio do 
 ```
  assets:
      - img/
