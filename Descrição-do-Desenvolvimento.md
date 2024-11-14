@@ -7,8 +7,8 @@
 
 ## Classes Utilizadas e suas Funcionalidades
 
-### Classe Arte
-Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do Titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
+> ### Classe Arte
+> Sua utilização é precisa para a estrutura da tela das artes da artista, ele fornece um apoio na estruturação do Titulo, subtitulo, descrição e Img como variável *String*, e espaçamento como um *Double* por ser uma variável de coordenação.
 
 ```
 class Arte{
