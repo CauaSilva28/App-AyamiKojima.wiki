@@ -356,3 +356,22 @@ Widget _conteudoSubCategorias(selectedTab, selectedSubCategoria, BuildContext co
   return SizedBox.shrink();
 }
 ```
+### Configuração de Telas do Projeto
+
+```
+class _MyHomePageState extends State<MyHomePage> {
+  int telaAtual = 1;
+
+  void trocandoTela(int novaTela) {
+    setState(() {
+      telaAtual = novaTela;
+    });
+  }
+
+  final List<Widget> telas = [
+    const ArtePage(),
+    const BiografiaPage(),
+    const ProjetosPage(),
+  ]; 
+...
+```
